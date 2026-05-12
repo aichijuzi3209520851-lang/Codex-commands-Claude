@@ -1,0 +1,35 @@
+{
+  "projectPath": ".",
+  "maxIterations": 3,
+  "claude": {
+    "bin": "claude",
+    "model": "deepseek-v4-pro",
+    "permissionMode": "acceptEdits",
+    "outputFormat": "json",
+    "extraArgs": [],
+    "env": {
+      "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+      "ANTHROPIC_AUTH_TOKEN": "REPLACE_WITH_YOUR_DEEPSEEK_KEY"
+    }
+  },
+  "codex": {
+    "bin": "codex",
+    "model": "gpt-5.5",
+    "reviewMode": "uncommitted",
+    "jsonReviewOutput": true,
+    "extraArgs": []
+  },
+  "qualityGate": {
+    "maxFindingsToPass": 0,
+    "failOnKeywords": [
+      "security",
+      "data loss",
+      "regression",
+      "race condition"
+    ]
+  },
+  "commands": {
+    "test": "",
+    "lint": ""
+  }
+}

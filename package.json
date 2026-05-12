@@ -1,0 +1,11 @@
+{
+  "name": "codex-claude-supervisor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Codex supervises Claude Code (DeepSeek) in iterative coding loops",
+  "type": "module",
+  "scripts": {
+    "loop": "node ./bin/supervisor.mjs",
+    "smoke": "node ./bin/smoke.mjs"
+  }
+}

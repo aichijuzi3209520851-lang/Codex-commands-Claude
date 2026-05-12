@@ -1,0 +1,37 @@
+{
+  "name": "codex-claude-supervisor",
+  "version": "0.1.0",
+  "description": "Use Codex as supervisor and Claude Code as implementation worker in iterative loops.",
+  "author": {
+    "name": "Local"
+  },
+  "homepage": "https://github.com/openai/plugins",
+  "repository": "https://github.com/openai/plugins",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "claude",
+    "supervisor",
+    "code-review",
+    "workflow"
+  ],
+  "interface": {
+    "displayName": "Codex Claude Supervisor",
+    "shortDescription": "Codex supervises Claude coding loops",
+    "longDescription": "Local workflow plugin shell that pairs Claude Code implementation runs with Codex review gates and iterative quality loops.",
+    "developerName": "Local",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/openai/plugins",
+    "privacyPolicyURL": "https://openai.com/policies/privacy-policy/",
+    "termsOfServiceURL": "https://openai.com/policies/terms-of-use/",
+    "defaultPrompt": [
+      "Run a Codex-supervised Claude implementation loop for this repo"
+    ],
+    "brandColor": "#0A6EBD",
+    "screenshots": []
+  }
+}
